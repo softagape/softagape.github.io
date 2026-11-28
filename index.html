@@ -56,6 +56,8 @@
     padding: 10px 16px; border-radius: 10px; font-size: 15px; align-self: flex-start;
   }
   .btn:hover { opacity: 0.9; }
+  .langs { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .langs li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 14px; color: var(--muted); }
   .note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 16px 20px; color: var(--muted); font-size: 15.5px; }
   .section-text { color: var(--muted); font-size: 15.5px; }
   .section-text h3 { color: var(--ink); font-size: 17px; margin: 20px 0 4px; }
@@ -124,9 +126,29 @@
 
   <h2><span class="ko">Android 앱</span><span class="en">Android apps</span></h2>
   <p class="section-text">
-    <span class="ko">모두 무료이고, 인터넷 연결 없이 쓸 수 있는 간단한 앱들입니다.</span>
-    <span class="en">All free, simple apps that work without an internet connection.</span>
+    <span class="ko">모두 무료이고, 인터넷 연결 없이 쓸 수 있는 간단한 앱들입니다. 다섯 앱 모두 아래 18개 언어를 지원합니다.</span>
+    <span class="en">All free, simple apps that work without an internet connection. All five apps support the 18 languages below.</span>
   </p>
+  <ul class="langs" aria-label="Supported languages">
+    <li><span class="ko">영어</span><span class="en">English</span></li>
+    <li><span class="ko">한국어</span><span class="en">Korean</span></li>
+    <li><span class="ko">아랍어</span><span class="en">Arabic</span></li>
+    <li><span class="ko">스페인어</span><span class="en">Spanish</span></li>
+    <li><span class="ko">중국어(간체)</span><span class="en">Chinese (Simplified)</span></li>
+    <li><span class="ko">중국어(번체)</span><span class="en">Chinese (Traditional)</span></li>
+    <li><span class="ko">힌디어</span><span class="en">Hindi</span></li>
+    <li><span class="ko">포르투갈어</span><span class="en">Portuguese</span></li>
+    <li><span class="ko">벵골어</span><span class="en">Bengali</span></li>
+    <li><span class="ko">러시아어</span><span class="en">Russian</span></li>
+    <li><span class="ko">일본어</span><span class="en">Japanese</span></li>
+    <li><span class="ko">프랑스어</span><span class="en">French</span></li>
+    <li><span class="ko">독일어</span><span class="en">German</span></li>
+    <li><span class="ko">히브리어</span><span class="en">Hebrew</span></li>
+    <li><span class="ko">이탈리아어</span><span class="en">Italian</span></li>
+    <li><span class="ko">터키어</span><span class="en">Turkish</span></li>
+    <li><span class="ko">베트남어</span><span class="en">Vietnamese</span></li>
+    <li><span class="ko">인도네시아어</span><span class="en">Indonesian</span></li>
+  </ul>
   <div class="cards">
     <article class="card">
       <span class="tag"><span class="ko">교육</span><span class="en">Education</span></span>
@@ -184,8 +206,8 @@
       <span class="tag">Web</span>
       <h3>Bible is Agape</h3>
       <p>
-        <span class="ko">한국어, 영어, 아랍어 성경을 나란히 비교해 읽을 수 있는 웹사이트입니다.</span>
-        <span class="en">Read Korean, English and Arabic Bible translations side by side on the web.</span>
+        <span class="ko">18개 언어의 성경을 나란히 놓고 비교해 읽을 수 있는 웹사이트입니다. 지원 언어는 위 앱과 같습니다.</span>
+        <span class="en">Read the Bible in 18 languages and compare translations side by side. It supports the same languages as the apps above.</span>
       </p>
       <a class="btn" href="https://www.bibleisagape.com/"><span class="ko">사이트 가기</span><span class="en">Visit site</span></a>
     </article>
